@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "client1",
+      "password_hash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "name": "John Doe",
+      "role": "client"
+    },
+    {
+      "id": 2,
+      "username": "client2",
+      "password_hash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "name": "Jane Smith",
+      "role": "client"
+    },
+    {
+      "id": 3,
+      "username": "admin",
+      "password_hash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+      "name": "Admin User",
+      "role": "admin"
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "project_status": "In Review",
+      "user_id": 1
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "project_status": "Approved",
+      "user_id": 2
+    }
+  ]
+}
