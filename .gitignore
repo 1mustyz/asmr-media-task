@@ -3,6 +3,7 @@ env/
 ENV/
 .venv/
 .env/
+/node_modules
 
 # Python cache files
 __pycache__/
