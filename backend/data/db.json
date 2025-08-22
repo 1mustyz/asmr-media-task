@@ -26,7 +26,7 @@
     {
       "id": 1,
       "name": "John Doe",
-      "project_status": "In Review",
+      "project_status": "Draft",
       "user_id": 1
     },
     {
